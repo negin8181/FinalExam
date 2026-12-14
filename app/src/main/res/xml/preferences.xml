@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <EditTextPreference
+        android:key="name"
+        android:title="이름"
+        android:dialogTitle="이름"
+        android:defaultValue="Negin Hassanzadeh Mojaveri"
+        app:useSimpleSummaryProvider="true" />
+
+    <EditTextPreference
+        android:key="photo"
+        android:title="사진"
+        android:dialogTitle="사진"
+        android:defaultValue="myImage.jpg"
+        app:useSimpleSummaryProvider="true" />
+
+    <EditTextPreference
+        android:key="age"
+        android:title="나이"
+        android:dialogTitle="나이"
+        android:defaultValue="24"
+        app:useSimpleSummaryProvider="true" />
+
+    <EditTextPreference
+        android:key="job"
+        android:title="직업"
+        android:dialogTitle="직업"
+        android:defaultValue="대학생"
+        app:useSimpleSummaryProvider="true" />
+
+    <ListPreference
+        android:key="color"
+        android:title="배경 색상은 ?"
+        android:dialogTitle="배경 색상"
+        android:entries="@array/color"
+        android:entryValues="@array/color_values"
+        android:defaultValue="0"
+        app:useSimpleSummaryProvider="true" />
+
+    <CheckBoxPreference
+        android:key="background"
+        android:title="배경 이미지 적용할까요 ?"
+        android:defaultValue="true" />
+
+    <CheckBoxPreference
+        android:key="music"
+        android:title="배경 음악 적용할까요 ?"
+        android:defaultValue="false" />
+
+</PreferenceScreen>
